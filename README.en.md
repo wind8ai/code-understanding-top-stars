@@ -3,20 +3,20 @@
 [中文](./README.md) | **English**
 
 > Curated Code Understanding Tools — Architecture Mapping · API Extraction · CLI Conversion · Module Decomposition  
-> Source: [wind8ai code-understanding list](https://github.com/stars/wind8ai/lists/code-understanding) · Updated: 2026-12-08
+> Source: [wind8ai code-understanding list](https://github.com/stars/wind8ai/lists/code-understanding) · Updated: 2026-12-13
 
 ---
 
 ## Contents
 
-01. [Graphify-Labs/graphify (158k ⭐)](#1-graphify-labsgraphify-158k-)
+01. [Graphify-Labs/graphify (160k ⭐)](#1-graphify-labsgraphify-160k-)
 02. [Egonex-AI/Understand-Anything (96k ⭐)](#2-egonex-aiunderstand-anything-96k-)
 03. [colbymchenry/codegraph (80k ⭐)](#3-colbymchenrycodegraph-80k-)
-04. [HKUDS/CLI-Anything (72k ⭐)](#4-hkudscli-anything-72k-)
+04. [HKUDS/CLI-Anything (73k ⭐)](#4-hkudscli-anything-73k-)
 05. [upstash/context7 (66k ⭐)](#5-upstashcontext7-66k-)
 06. [alibaba/open-code-review (59k ⭐)](#6-alibabaopen-code-review-59k-)
 07. [abhigyanpatwari/GitNexus (49k ⭐)](#7-abhigyanpatwarigitnexus-49k-)
-08. [getzep/graphiti (33k ⭐)](#8-getzepgraphiti-33k-)
+08. [getzep/graphiti (34k ⭐)](#8-getzepgraphiti-34k-)
 09. [tirth8205/code-review-graph (33k ⭐)](#9-tirth8205code-review-graph-33k-)
 10. [swagger-api/swagger-ui (29k ⭐)](#10-swagger-apiswagger-ui-29k-)
 11. [google/python-fire (28k ⭐)](#11-googlepython-fire-28k-)
@@ -27,7 +27,7 @@
 16. [networkx/networkx (17k ⭐)](#16-networkxnetworkx-17k-)
 17. [github/codeql (10k ⭐)](#17-githubcodeql-10k-)
 18. [oclif/oclif (9.6k ⭐)](#18-oclifoclif-96k-)
-19. [MinishLab/semble (6.5k ⭐)](#19-minishlabsemble-65k-)
+19. [MinishLab/semble (6.6k ⭐)](#19-minishlabsemble-66k-)
 20. [vitali87/code-graph-rag (5.5k ⭐)](#20-vitali87code-graph-rag-55k-)
 21. [joernio/joern (3.7k ⭐)](#21-joerniojoern-37k-)
 22. [AIDotNet/OpenDeepWiki (3.7k ⭐)](#22-aidotnetopendeepwiki-37k-)
@@ -36,14 +36,14 @@
 25. [Redocly/redocly-cli (1.6k ⭐)](#25-redoclyredocly-cli-16k-)
 26. [OpenBMB/RepoAgent (1.1k ⭐)](#26-openbmbrepoagent-11k-)
 27. [archguard/archguard (681 ⭐)](#27-archguardarchguard-681-)
-28. [unclebob/uml-viewer (509 ⭐)](#28-unclebobuml-viewer-509-)
+28. [unclebob/uml-viewer (514 ⭐)](#28-unclebobuml-viewer-514-)
 
 ---
 
-## 1. Graphify-Labs/graphify (158k ⭐)
+## 1. Graphify-Labs/graphify (160k ⭐)
 
 **🔗** https://github.com/Graphify-Labs/graphify  
-**🍴** Forks 15k | **🔄** Updated 2026-12-07  
+**🍴** Forks 15k | **🔄** Updated 2026-12-12  
 **👤** Safi (safishamsi) — London-based AI engineer, MSc Data Science (Distinction) from University of Birmingham, focused on healthcare AI and knowledge graphs
 
 > >>>>>> ed330c2 (chore: update code-understanding-top-stars 2026-07-08)
@@ -55,7 +55,7 @@
 ## 2. Egonex-AI/Understand-Anything (96k ⭐)
 
 **🔗** https://github.com/Egonex-AI/Understand-Anything  
-**🍴** Forks 8.1k | **🔄** Updated 2026-11-25  
+**🍴** Forks 8.2k | **🔄** Updated 2026-12-12  
 **👤** Lum1104 — interactive code knowledge graph developer, focused on making code "seen, not impressed"
 
 > >>>>>> ed330c2 (chore: update code-understanding-top-stars 2026-07-08)
@@ -67,7 +67,7 @@
 ## 3. colbymchenry/codegraph (80k ⭐)
 
 **🔗** https://github.com/colbymchenry/codegraph  
-**🍴** Forks 5.3k | **🔄** Updated 2026-12-05  
+**🍴** Forks 5.4k | **🔄** Updated 2026-12-13  
 **👤** Colby McHenry — independent developer with 15+ years of software development experience
 
 > Pre-indexed code knowledge graph providing precise context for AI agents. Runs 100% locally — no servers, no API keys. Supports Claude Code, Codex, Gemini CLI, Cursor, OpenCode, AntiGravity, Kiro, Hermes Agent, and other mainstream platforms. Reduces token consumption and tool calls through pre-built indexing, enabling AI to understand codebase structure more efficiently.
@@ -76,7 +76,7 @@
 
 ---
 
-## 4. HKUDS/CLI-Anything (72k ⭐)
+## 4. HKUDS/CLI-Anything (73k ⭐)
 
 **🔗** https://github.com/HKUDS/CLI-Anything  
 **🍴** Forks 6.7k | **🔄** Updated 2026-11-20  
@@ -91,7 +91,7 @@
 ## 5. upstash/context7 (66k ⭐)
 
 **🔗** https://github.com/upstash/context7  
-**🍴** Forks 3.3k | **🔄** Updated 2026-12-07  
+**🍴** Forks 3.4k | **🔄** Updated 2026-12-12  
 **👤** Upstash — Serverless Data Platform company providing Redis/vector database/message queue cloud services
 
 > Provides up-to-date code documentation context for LLMs and AI code editors. Solves the code hallucination problem caused by outdated LLM training data — no more generating obsolete APIs and deprecated usage patterns. Integrates via MCP server into AI editors like Cursor, Claude Code, and Windsurf. Adding `use context7` to prompts automatically pulls the latest documentation and code examples for target libraries, injecting them into LLM context. Supports real-time documentation indexing for thousands of open-source libraries.
@@ -103,7 +103,7 @@
 ## 6. alibaba/open-code-review (59k ⭐)
 
 **🔗** https://github.com/alibaba/open-code-review  
-**🍴** Forks 4.7k | **🔄** Updated 2026-12-04  
+**🍴** Forks 4.7k | **🔄** Updated 2026-12-12  
 **👤** Alibaba — originated from Alibaba's internal official AI code review assistant, serving tens of thousands of developers and identifying millions of code defects
 
 > Open-source AI-powered code review CLI. Reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. Core design: **deterministic engineering × agent hybrid architecture** — uses hard engineering constraints for review steps that must not go wrong (precise file selection, smart file bundling, fine-grained rule matching, external positioning and reflection modules), while the agent handles dynamic decisions (scenario-tuned prompts and toolsets). Supports workspace mode, branch comparison, and single-commit review. Integrates into Claude Code (Plugin/Skill), Codex, and other coding agents as a slash command. Supports CI/CD integration (GitHub Actions / GitLab CI), with built-in Alibaba official ruleset (NPE, thread-safety, XSS, SQL injection, etc.). Go implementation, multi-platform binaries distributed via NPM.
@@ -115,7 +115,7 @@
 ## 7. abhigyanpatwari/GitNexus (49k ⭐)
 
 **🔗** https://github.com/abhigyanpatwari/GitNexus  
-**🍴** Forks 5.5k | **🔄** Updated 2026-12-07  
+**🍴** Forks 5.5k | **🔄** Updated 2026-12-13  
 **👤** Abhigyan Patwari (Akon Labs) — code intelligence engine developer
 
 > Builds a "code nervous system" for agent context. Indexes any codebase into a knowledge graph — covering every dependency, call chain, cluster, and execution flow — then exposes it through smart tools so AI agents never miss code. Two modes: **CLI + MCP** (`npm install -g gitnexus`, local repo indexing, connects to Cursor/Claude Code/Codex/Windsurf/OpenCode via MCP server, using LadybugDB persistent storage and native Tree-sitter parsing) and **Web UI** (browser-based visual graph explorer + AI chat). Bridge mode connects both. Claims "Like DeepWiki, but deeper" — DeepWiki helps you understand code, GitNexus lets you analyze it, because the knowledge graph tracks every relationship, not just descriptions. Enterprise edition offers PR blast radius analysis, automatic code wiki updates, and multi-repo unified graphs.
@@ -124,10 +124,10 @@
 
 ---
 
-## 8. getzep/graphiti (33k ⭐)
+## 8. getzep/graphiti (34k ⭐)
 
 **🔗** https://github.com/getzep/graphiti  
-**🍴** Forks 3.5k | **🔄** Updated 2026-12-08  
+**🍴** Forks 3.5k | **🔄** Updated 2026-12-11  
 **👤** getzep — open-source developer
 
 > Build Real-Time Knowledge Graphs for AI Agents
@@ -151,7 +151,7 @@
 ## 10. swagger-api/swagger-ui (29k ⭐)
 
 **🔗** https://github.com/swagger-api/swagger-ui  
-**🍴** Forks 9.2k | **🔄** Updated 2026-12-05  
+**🍴** Forks 9.2k | **🔄** Updated 2026-12-12  
 **👤** SmartBear / Swagger team — API toolchain industry standard setter
 
 > Automatically generates interactive API documentation interfaces from Swagger/OpenAPI specifications. Provides online "Try it out" API trial calls, request/response model viewing, parameter descriptions, and more. The de facto standard for API documentation visualization, essential for almost every RESTful project.
@@ -175,7 +175,7 @@
 ## 12. tree-sitter/tree-sitter (28k ⭐)
 
 **🔗** https://github.com/tree-sitter/tree-sitter  
-**🍴** Forks 3.1k | **🔄** Updated 2026-12-07  
+**🍴** Forks 3.1k | **🔄** Updated 2026-12-13  
 **👤** Tree-sitter Community — created by Max Brunsfeld (former GitHub Atom team), now an independent open-source project
 
 > Incremental parser generator and parsing library — the foundational cornerstone for nearly all modern code analysis tools. Builds concrete syntax trees (CST) for source files and efficiently incrementally updates them as files are edited. Design goals: universal (can parse any programming language, 200+ language grammars available), extremely fast (parses on every keystroke), robust (still produces useful results even with syntax errors), zero-dependency (pure C runtime, embeddable in any application). Provides Rust/Wasm/Node/Python and other language bindings plus CLI tools. Higher-level tools like GitNexus, graphify, Aider, and Codebase-Memory all rely on tree-sitter for underlying parsing. The preferred infrastructure for building custom code understanding pipelines.
@@ -187,7 +187,7 @@
 ## 13. OpenAPITools/openapi-generator (27k ⭐)
 
 **🔗** https://github.com/OpenAPITools/openapi-generator  
-**🍴** Forks 7.8k | **🔄** Updated 2026-12-07  
+**🍴** Forks 7.8k | **🔄** Updated 2026-12-10  
 **👤** OpenAPI Tools Community — OpenAPI ecosystem core project
 
 > Given an OpenAPI Spec (v2/v3), automatically generates API client SDKs, server stubs, documentation, and configurations. Supports 50+ programming languages/frameworks, covering Java/Python/TypeScript/Go/Ruby/C#/Rust and other mainstream languages. The industrial-grade standard tool for API spec-driven development and the top choice for generating CLI clients from OpenAPI specs.
@@ -199,7 +199,7 @@
 ## 14. semgrep/semgrep (18k ⭐)
 
 **🔗** https://github.com/semgrep/semgrep  
-**🍴** Forks 1.2k | **🔄** Updated 2026-12-08  
+**🍴** Forks 1.3k | **🔄** Updated 2026-12-11  
 **👤** Semgrep Inc. (formerly r2c / Return To Corp) — code security analysis company
 
 > Semantic grep for code. Finds bug variants using **patterns that look like source code** — no ASTs, regular expressions, or complex DSLs needed. Supports 30+ languages (Apex/Bash/C/C++/C#/Go/Java/JavaScript/Kotlin/Python/Ruby/Rust/Swift/TypeScript, etc.). While `grep "2"` only matches the string "2", Semgrep can match semantically equivalent "2" in `x=1; y=x+1`. Custom rules can batch-extract API call patterns, route definitions, and security vulnerabilities from code. The open-source version is limited to single-function/file analysis; the enterprise edition supports cross-file and cross-function data flow analysis.
@@ -211,7 +211,7 @@
 ## 15. swagger-api/swagger-codegen (18k ⭐)
 
 **🔗** https://github.com/swagger-api/swagger-codegen  
-**🍴** Forks 5.9k | **🔄** Updated 2026-11-26  
+**🍴** Forks 5.9k | **🔄** Updated 2026-12-11  
 **👤** SmartBear / Swagger team
 
 > Template-driven code generation engine that parses OpenAPI/Swagger definitions to automatically generate documentation, API clients, and server stubs. Multi-language and multi-framework support. The predecessor to openapi-generator. The two have highly overlapping functionality; new projects are recommended to prioritize openapi-generator.
@@ -223,7 +223,7 @@
 ## 16. networkx/networkx (17k ⭐)
 
 **🔗** https://github.com/networkx/networkx  
-**🍴** Forks 3.7k | **🔄** Updated 2026-12-08  
+**🍴** Forks 3.7k | **🔄** Updated 2026-12-11  
 **👤** networkx — open-source developer
 
 > Network Analysis in Python
@@ -235,7 +235,7 @@
 ## 17. github/codeql (10k ⭐)
 
 **🔗** https://github.com/github/codeql  
-**🍴** Forks 2.2k | **🔄** Updated 2026-12-07  
+**🍴** Forks 2.2k | **🔄** Updated 2026-12-12  
 **👤** GitHub — the official analysis engine from the world's largest code hosting platform
 
 > Code query language and analysis platform powering GitHub Advanced Security's code scanning feature. Treats code as a database, using a SQL-like query language (QL) to precisely locate patterns, vulnerabilities, and structural relationships in code. Includes standard libraries and thousands of pre-built queries, supporting C/C++/C#/Go/Java/JavaScript/Python/Ruby/Swift. Provides VS Code extension, CLI tools, and CI/CD integration. Custom queries can extract API endpoint definitions, route tables, call chains, and other structured information. Open-source for open-source project analysis; commercial license required for private repositories.
@@ -247,7 +247,7 @@
 ## 18. oclif/oclif (9.6k ⭐)
 
 **🔗** https://github.com/oclif/oclif  
-**🍴** Forks 362 | **🔄** Updated 2026-12-02  
+**🍴** Forks 362 | **🔄** Updated 2026-12-12  
 **👤** Salesforce — the framework behind Heroku CLI
 
 > Node.js CLI framework for creating, building, and publishing command-line tools. Plugin architecture supporting multi-command organization, automatic help documentation generation, native TypeScript support, and hook system. Well-known tools including Heroku CLI and Salesforce CLI are all built on oclif. Suitable for encapsulating extracted API information into standardized CLI tool products.
@@ -256,10 +256,10 @@
 
 ---
 
-## 19. MinishLab/semble (6.5k ⭐)
+## 19. MinishLab/semble (6.6k ⭐)
 
 **🔗** https://github.com/MinishLab/semble  
-**🍴** Forks 298 | **🔄** Updated 2026-12-05  
+**🍴** Forks 298 | **🔄** Updated 2026-12-12  
 **👤** Minish Lab — two-person open-source lab (pringled & stephantul), focused on NLP and efficient models
 
 > Fast and precise code search tool for agents. Reduces token consumption by approximately 98% compared to grep+read. Provides semantic code search capabilities for AI coding assistants, enabling agents to precisely locate relevant code snippets in large codebases instead of brute-force file traversal.
@@ -271,7 +271,7 @@
 ## 20. vitali87/code-graph-rag (5.5k ⭐)
 
 **🔗** https://github.com/vitali87/code-graph-rag  
-**🍴** Forks 744 | **🔄** Updated 2026-12-08  
+**🍴** Forks 747 | **🔄** Updated 2026-12-13  
 **👤** Vitali Avagyan (vitali87) — creator of Code-Graph-RAG and developer of systems tooling
 
 > Code knowledge-graph and RAG tool for multi-language monorepos, using Tree-sitter and Memgraph to support natural-language queries, semantic retrieval, structural editing, and relationship analysis.
@@ -283,7 +283,7 @@
 ## 21. joernio/joern (3.7k ⭐)
 
 **🔗** https://github.com/joernio/joern  
-**🍴** Forks 480 | **🔄** Updated 2026-12-07  
+**🍴** Forks 480 | **🔄** Updated 2026-12-12  
 **👤** joern.io — pioneer in code property graphs (originated from Saarland University research)
 
 > Open-source code analysis platform for analyzing source code, bytecode, and binary executables. Core concept is the **Code Property Graph (CPG)** — unifying ASTs, control flow graphs, and data flow graphs into a single cross-language queryable graph structure, stored in a custom graph database. Uses a Scala DSL query language to mine code. Supports C/C++/Java/JavaScript/Python/Kotlin/Binary. Aims to provide foundational tooling for vulnerability discovery and static program analysis research. Interactive REPL interface, Docker deployment support, can run in server mode.
@@ -295,7 +295,7 @@
 ## 22. AIDotNet/OpenDeepWiki (3.7k ⭐)
 
 **🔗** https://github.com/AIDotNet/OpenDeepWiki  
-**🍴** Forks 469 | **🔄** Updated 2026-12-04  
+**🍴** Forks 470 | **🔄** Updated 2026-12-04  
 **👤** AIDotNet — .NET AI ecosystem open-source organization
 
 > Open-source DeepWiki version built on .NET 9 and Semantic Kernel. AI-driven code knowledge management platform: automatically analyzes code structure, understands core concepts, and generates documentation and knowledge graphs. Supports repositories from GitHub/GitLab/AtomGit/Gitee/Gitea and other platforms, converting them into knowledge bases in minutes. Automatically generates Mermaid code structure diagrams. Supports custom AI models and APIs, multiple databases (SQLite/PostgreSQL/MySQL/SqlServer), and multi-language interfaces. Provides conversational interaction for deep code understanding, MCP protocol integration (can serve as MCPServer for other AI models), SEO-friendly Next.js frontend, and data fine-tuning platform. Supports ZIP/local file uploads.
@@ -319,7 +319,7 @@
 ## 24. FSoft-AI4Code/CodeWiki (1.9k ⭐)
 
 **🔗** https://github.com/FSoft-AI4Code/CodeWiki  
-**🍴** Forks 280 | **🔄** Updated 2026-11-27  
+**🍴** Forks 281 | **🔄** Updated 2026-11-27  
 **👤** FSoft AI4Code — AI code research team under Vietnam's FPT Software
 
 > ACL 2026 paper open-source project — holistic structured documentation generation framework for large-scale codebases. Uses dynamic programming-inspired hierarchical decomposition strategy, supporting codebases of any size (tested 86K-1.4M LOC). Recursive multi-agent system (cluster-analyzer → file-analyzer → doc-generator → validator) analyzes layer by layer: clustering → file-level analysis → documentation generation → cross-validation. Supports 8 programming languages (Python/Java/JavaScript/TypeScript/C++/C#/Go/Rust), generates cross-module interaction analysis, Mermaid architecture diagrams, and visual artifacts. Supports multiple LLM providers (OpenAI/Anthropic/AWS Bedrock/Azure), and subscription mode via Claude Code/Codex CLI (no API key required).
@@ -331,7 +331,7 @@
 ## 25. Redocly/redocly-cli (1.6k ⭐)
 
 **🔗** https://github.com/Redocly/redocly-cli  
-**🍴** Forks 252 | **🔄** Updated 2026-12-07  
+**🍴** Forks 256 | **🔄** Updated 2026-12-11  
 **👤** Redocly — API documentation and design platform company
 
 > CLI tool that makes OpenAPI development simple. Lint/validate against any standard, generate beautiful interactive documentation, preview API definitions, and bundle multi-file OpenAPI specs. Suitable for standardized validation and documentation rendering after API extraction.
@@ -343,7 +343,7 @@
 ## 26. OpenBMB/RepoAgent (1.1k ⭐)
 
 **🔗** https://github.com/OpenBMB/RepoAgent  
-**🍴** Forks 147 | **🔄** Updated 2024-12-23  
+**🍴** Forks 146 | **🔄** Updated 2024-12-23  
 **👤** OpenBMB — open-source developer
 
 > >>>>>> ed330c2 (chore: update code-understanding-top-stars 2026-07-08)
@@ -364,7 +364,7 @@
 
 ---
 
-## 28. unclebob/uml-viewer (509 ⭐)
+## 28. unclebob/uml-viewer (514 ⭐)
 
 **🔗** https://github.com/unclebob/uml-viewer  
 **🍴** Forks 84 | **🔄** Updated 2026-11-10  
@@ -379,7 +379,7 @@
 
 ### 🏗️ Code Graph & Architecture Analysis
 
-- [graphify](#1-graphify-labsgraphify-158k-) — >>>>>> ed330c2 (chore: update code-understanding-top-stars 2…
+- [graphify](#1-graphify-labsgraphify-160k-) — >>>>>> ed330c2 (chore: update code-understanding-top-stars 2…
 - [Understand-Anything](#2-egonex-aiunderstand-anything-96k-) — >>>>>> ed330c2 (chore: update code-understanding-top-stars 2…
 - [codegraph](#3-colbymchenrycodegraph-80k-) — Pre-indexed code knowledge graph providing precise context f…
 - [GitNexus](#7-abhigyanpatwarigitnexus-49k-) — Builds a "code nervous system" for agent context
@@ -404,22 +404,22 @@
 
 ### 🔌 CLI Conversion & Frameworks
 
-- [CLI-Anything](#4-hkudscli-anything-72k-) — "Today's software serves humans 👨‍💻, tomorrow's users will b…
+- [CLI-Anything](#4-hkudscli-anything-73k-) — "Today's software serves humans 👨‍💻, tomorrow's users will b…
 - [python-fire](#11-googlepython-fire-28k-) — Automatically generates command-line interfaces from any Pyt…
 - [oclif](#18-oclifoclif-96k-) — Node
 
 ### 🔍 Code Review & Semantic Search
 
-- [CLI-Anything](#4-hkudscli-anything-72k-) — "Today's software serves humans 👨‍💻, tomorrow's users will b…
+- [CLI-Anything](#4-hkudscli-anything-73k-) — "Today's software serves humans 👨‍💻, tomorrow's users will b…
 - [open-code-review](#6-alibabaopen-code-review-59k-) — Open-source AI-powered code review CLI
-- [graphiti](#8-getzepgraphiti-33k-) — Build Real-Time Knowledge Graphs for AI Agents
+- [graphiti](#8-getzepgraphiti-34k-) — Build Real-Time Knowledge Graphs for AI Agents
 - [code-review-graph](#9-tirth8205code-review-graph-33k-) — Stop burning tokens, start reviewing smartly
 - [networkx](#16-networkxnetworkx-17k-) — Network Analysis in Python
-- [semble](#19-minishlabsemble-65k-) — Fast and precise code search tool for agents
+- [semble](#19-minishlabsemble-66k-) — Fast and precise code search tool for agents
 - [redocly-cli](#25-redoclyredocly-cli-16k-) — CLI tool that makes OpenAPI development simple
 - [RepoAgent](#26-openbmbrepoagent-11k-) — >>>>>> ed330c2 (chore: update code-understanding-top-stars 2…
 - [archguard](#27-archguardarchguard-681-) — ArchGuard is a architecture workbench, also for architecture…
-- [uml-viewer](#28-unclebobuml-viewer-509-) — Interactive UML viewer built with Quil and EDN, supporting d…
+- [uml-viewer](#28-unclebobuml-viewer-514-) — Interactive UML viewer built with Quil and EDN, supporting d…
 
 
 ---
@@ -439,4 +439,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-08*
+*Curated by wind8 | 2026-12-13*
